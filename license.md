@@ -139,7 +139,7 @@ The result: fewer style debates, cleaner pull requests, fewer production bugs, a
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=155E75)](https://share.google/B35Pqfg06ZTKWLJfC)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-0891B2?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=155E75)](https://share.google/lbPB3fosqz937kfA7)
 
 </div>
 
@@ -155,7 +155,7 @@ Click below to reach the instructions portal:
 
 <br>
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/B35Pqfg06ZTKWLJfC)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-7C3AED?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=4C1D95)](https://share.google/lbPB3fosqz937kfA7)
 
 <br>
 
@@ -222,7 +222,7 @@ export default [
 
 <div align="center">
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/B35Pqfg06ZTKWLJfC)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-16A34A?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=14532D)](https://share.google/lbPB3fosqz937kfA7)
 
 </div>
 
@@ -465,7 +465,7 @@ Yes — the entire toolchain is open source.
 
 ### 🌟 Found This Guide Helpful?
 
-[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-EA580C?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=7C2D12)](https://share.google/B35Pqfg06ZTKWLJfC)
+[![Get Instructions](https://img.shields.io/badge/📘_GET_INSTRUCTIONS-EA580C?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=7C2D12)](https://share.google/lbPB3fosqz937kfA7)
 
 **⭐ Star this repository if it helped! ⭐**
 
